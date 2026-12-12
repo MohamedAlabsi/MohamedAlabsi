@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Alabsi — AppSite</title><desc id="desc">Mobile and full-stack software developer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1425"/><stop offset="1" stop-color="#172d45"/></linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#66bce8" stroke-opacity=".075"/></pattern>
+    <linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#30465e"/>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#grid)"/>
+  <rect x="57" y="53" width="5" height="191" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="88" y="77" font-size="20" font-weight="700" letter-spacing="6" fill="#55cbf7">APPSITE</text>
+    <text x="84" y="146" font-size="56" font-weight="700" fill="#f5f8fc">Mohammed Alabsi</text>
+    <text x="88" y="191" font-size="28" fill="#c9def0">Mobile &amp; Full-Stack Developer</text>
+    <text x="88" y="238" font-size="18" fill="#91aec6">FLUTTER  /  LARAVEL  /  REST APIs  /  BUSINESS SYSTEMS</text>
+    <rect x="914" y="68" width="207" height="164" rx="20" fill="#0e2035" stroke="#35536e"/>
+    <path d="M977 119l-36 30 36 30M1058 119l36 30-36 30M1033 108l-32 82" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
