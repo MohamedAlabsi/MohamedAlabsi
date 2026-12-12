@@ -36,8 +36,6 @@ I'm **Mohammed Alabsi (محمد العبسي)**, an independent software develop
 | Project | Focus | Technologies |
 | :--- | :--- | :--- |
 | **[AppSite](https://appsite.cc)** | Software development services and web portfolio | Laravel, web development |
-| **[Ehsas](https://ehsas.appsite.cc)** | Multilingual status images, quotes and greeting cards | Flutter, Laravel, REST API |
-| **[Color Voyage](https://play.google.com/store/apps/details?id=cc.appsite.colors)** | Color-by-number mobile experience | Flutter, Dart |
 | **Embroidery World** | Digital cross-stitch patterns and interactive embroidery | Flutter, Dart, Laravel |
 
 Some projects are private or under development.
