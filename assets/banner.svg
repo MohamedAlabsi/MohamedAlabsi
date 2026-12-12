@@ -1,19 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Mohammed Alabsi — AppSite</title><desc id="desc">Mobile and full-stack software developer</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1425"/><stop offset="1" stop-color="#172d45"/></linearGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#66bce8" stroke-opacity=".075"/></pattern>
-    <linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
-  </defs>
-  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#30465e"/>
-  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#grid)"/>
-  <rect x="57" y="53" width="5" height="191" rx="2.5" fill="url(#accent)"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="88" y="77" font-size="20" font-weight="700" letter-spacing="6" fill="#55cbf7">APPSITE</text>
-    <text x="84" y="146" font-size="56" font-weight="700" fill="#f5f8fc">Mohammed Alabsi</text>
-    <text x="88" y="191" font-size="28" fill="#c9def0">Mobile &amp; Full-Stack Developer</text>
-    <text x="88" y="238" font-size="18" fill="#91aec6">FLUTTER  /  LARAVEL  /  REST APIs  /  BUSINESS SYSTEMS</text>
-    <rect x="914" y="68" width="207" height="164" rx="20" fill="#0e2035" stroke="#35536e"/>
-    <path d="M977 119l-36 30 36 30M1058 119l36 30-36 30M1033 108l-32 82" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Mohammed Alabsi | AppSite</title>
+<desc id="desc">Mobile and full-stack developer. Flutter, Laravel and REST APIs. Animated software architecture illustration.</desc>
+<defs>
+  <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#080f1c"/><stop offset=".56" stop-color="#101c31"/><stop offset="1" stop-color="#0a1425"/></linearGradient>
+  <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#7dd3fc"/><stop offset=".52" stop-color="#60a5fa"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2776bb" stop-opacity=".28"/><stop offset="1" stop-color="#2776bb" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#83c5ff" stroke-opacity=".055"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="350" rx="24"/></clipPath>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif}
+    .mono{font-family:Consolas,Monaco,monospace}
+    .orbit{transform-origin:968px 176px;animation:orbit 18s linear infinite}
+    .pulse{animation:pulse 3.6s ease-in-out infinite}
+    .pulse2{animation:pulse 3.6s ease-in-out -1.8s infinite}
+    .cursor{animation:blink 1.2s steps(1,end) infinite}
+    .flow{stroke-dasharray:6 13;animation:flow 3s linear infinite}
+    .scan{animation:scan 6s ease-in-out infinite}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+    @keyframes flow{to{stroke-dashoffset:-38}}
+    @keyframes scan{0%,100%{transform:translateY(0);opacity:.15}50%{transform:translateY(105px);opacity:.65}}
+    @media(prefers-reduced-motion:reduce){.orbit,.pulse,.pulse2,.cursor,.flow,.scan{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="350" fill="url(#background)"/>
+  <rect width="1200" height="350" fill="url(#grid)"/>
+  <ellipse cx="970" cy="160" rx="330" ry="270" fill="url(#halo)"/>
+  <path d="M0 311H750L825 350M780 0L850 70H1200" fill="none" stroke="#3b82f6" stroke-opacity=".13"/>
+  <path d="M0 349H1200" stroke="url(#accent)" stroke-width="3"/>
+  <g transform="translate(56 40)">
+    <rect x="0" y="0" width="38" height="38" rx="11" fill="#142c45" stroke="#34577a"/>
+    <path d="M15 12l-7 7 7 7m8-14 7 7-7 7M22 9l-6 20" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="25" fill="#b7ddff" font-size="18" font-weight="700" letter-spacing="5">APPSITE</text>
+    <text x="0" y="87" fill="#94b3d1" font-size="13" letter-spacing="3" font-weight="600">SOFTWARE DEVELOPMENT / DIGITAL PRODUCTS</text>
+    <text x="-2" y="153" font-size="57" font-weight="700" fill="#f5f8ff" letter-spacing="-1.5">Mohammed Alabsi</text>
+    <text x="0" y="196" font-size="27" font-weight="600" fill="url(#accent)">Mobile &amp; Full-Stack Developer</text>
+    <text x="0" y="231" font-size="17" fill="#a5b9d0">Building thoughtful mobile experiences and reliable backend systems.</text>
+    <g transform="translate(0 256)">
+      <rect width="101" height="29" rx="7" fill="#102b45" stroke="#345c82"/><text x="50.5" y="19.5" text-anchor="middle" font-size="13" fill="#91dcff">FLUTTER</text>
+      <rect x="112" width="105" height="29" rx="7" fill="#102b45" stroke="#345c82"/><text x="164.5" y="19.5" text-anchor="middle" font-size="13" fill="#91dcff">LARAVEL</text>
+      <rect x="228" width="105" height="29" rx="7" fill="#102b45" stroke="#345c82"/><text x="280.5" y="19.5" text-anchor="middle" font-size="13" fill="#91dcff">REST APIs</text>
+      <rect x="344" width="156" height="29" rx="7" fill="#102b45" stroke="#345c82"/><text x="422" y="19.5" text-anchor="middle" font-size="13" fill="#91dcff">BUSINESS SYSTEMS</text>
+    </g>
   </g>
+  <g>
+    <circle cx="968" cy="176" r="145" fill="none" stroke="#46658a" stroke-opacity=".35"/>
+    <circle cx="968" cy="176" r="124" fill="none" stroke="#4a8dc4" stroke-opacity=".20" stroke-dasharray="3 8"/>
+    <g class="orbit"><path d="M968 31a145 145 0 0 1 145 145" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity=".8"/><circle cx="1113" cy="176" r="5" fill="#7dd3fc"/><circle cx="823" cy="176" r="3" fill="#5eead4"/></g>
+    <g transform="translate(830 91)">
+      <rect x="3" y="8" width="276" height="180" rx="16" fill="#050b14" opacity=".48"/>
+      <rect width="276" height="180" rx="16" fill="#101e32" stroke="#48688b"/>
+      <path d="M0 34H276" stroke="#2a435f"/>
+      <circle cx="17" cy="17" r="3.5" fill="#fb7185"/><circle cx="29" cy="17" r="3.5" fill="#fbbf24"/><circle cx="41" cy="17" r="3.5" fill="#34d399"/>
+      <text x="257" y="21" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#9bb5d4">appsite.dev</text>
+      <g class="mono" font-size="14"><text x="19" y="61" fill="#93c5fd">class <tspan fill="#5eead4">Developer</tspan> {</text><text x="35" y="86" fill="#aabed4">  build();</text><text x="35" y="110" fill="#aabed4">  innovate();</text><text x="35" y="134" fill="#aabed4">  deliver();</text><text x="19" y="158" fill="#93c5fd">}</text></g>
+      <rect x="34" y="146" width="8" height="13" rx="1" fill="#5eead4" class="cursor"/>
+      <path d="M5 48H271" stroke="#7dd3fc" stroke-width="1" opacity=".2" class="scan"/>
+    </g>
+    <path d="M830 137H801V82H766M1106 222H1140V270H1168" fill="none" stroke="#61cfff" opacity=".6" class="flow"/>
+    <circle cx="766" cy="82" r="4" fill="#7dd3fc" class="pulse"/><circle cx="1168" cy="270" r="4" fill="#5eead4" class="pulse2"/>
+    <g transform="translate(887 294)"><rect width="162" height="27" rx="13.5" fill="#102a33" stroke="#2d6d70"/><circle cx="15" cy="13.5" r="3.5" fill="#5eead4" class="pulse"/><text x="30" y="18" font-size="11" font-weight="700" letter-spacing="1" fill="#b6f2e8">DESIGN · CODE · SHIP</text></g>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1199" height="349" rx="24" fill="none" stroke="#34506d"/>
 </svg>

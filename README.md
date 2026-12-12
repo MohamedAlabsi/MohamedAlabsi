@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://appsite.cc"><img src="https://img.shields.io/badge/Portfolio-appsite.cc-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppSite portfolio" /></a>
-  <a href="https://github.com/MohamedAlabsi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://appsite.cc"><img src="https://img.shields.io/badge/Explore%20AppSite-0D2439?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=7DD3FC" alt="Explore AppSite" /></a>
+  <a href="https://github.com/MohamedAlabsi?tab=repositories"><img src="https://img.shields.io/badge/View%20Repositories-0D2439?style=for-the-badge&amp;logo=github&amp;logoColor=E6EDF3" alt="View repositories" /></a>
 </p>
+
+<p align="center"><em>Mobile applications · Modern web platforms · Reliable backend systems</em></p>
 
 ## About me
 
