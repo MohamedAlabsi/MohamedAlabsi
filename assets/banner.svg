@@ -54,7 +54,7 @@
       <rect width="276" height="180" rx="16" fill="#101e32" stroke="#48688b"/>
       <path d="M0 34H276" stroke="#2a435f"/>
       <circle cx="17" cy="17" r="3.5" fill="#fb7185"/><circle cx="29" cy="17" r="3.5" fill="#fbbf24"/><circle cx="41" cy="17" r="3.5" fill="#34d399"/>
-      <text x="257" y="21" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#9bb5d4">appsite.dev</text>
+      <text x="257" y="21" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#9bb5d4">appsite.cc</text>
       <g class="mono" font-size="14"><text x="19" y="61" fill="#93c5fd">class <tspan fill="#5eead4">Developer</tspan> {</text><text x="35" y="86" fill="#aabed4">  build();</text><text x="35" y="110" fill="#aabed4">  innovate();</text><text x="35" y="134" fill="#aabed4">  deliver();</text><text x="19" y="158" fill="#93c5fd">}</text></g>
       <rect x="34" y="146" width="8" height="13" rx="1" fill="#5eead4" class="cursor"/>
       <path d="M5 48H271" stroke="#7dd3fc" stroke-width="1" opacity=".2" class="scan"/>
