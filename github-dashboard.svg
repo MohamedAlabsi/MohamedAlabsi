@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+<title id="title">AppSite developer activity dashboard</title><desc id="desc">GitHub contribution calendar, streaks, public repository statistics and language distribution.</desc>
+<defs>
+<linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#14263e"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#83c5ff" stroke-opacity=".045"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.pulse{animation:pulse 3s ease-in-out infinite}.scan{animation:scan 7s linear infinite;stroke-dasharray:15 90}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@keyframes scan{to{stroke-dashoffset:-210}}@media(prefers-reduced-motion:reduce){.pulse,.scan{animation:none}}</style>
+</defs><rect x="1" y="1" width="1198" height="608" rx="24" fill="url(#bg)" stroke="#34506d"/><rect x="1" y="1" width="1198" height="608" rx="24" fill="url(#grid)"/>
+<path d="M35 88H1165" stroke="#324a65"/><path d="M35 88H1165" stroke="url(#accent)" stroke-width="2" class="scan"/>
+<circle cx="1146" cy="42" r="6" fill="#5eead4" class="pulse"/>
+<text x="35" y="32" font-size="15" fill="#7dd3fc" font-weight="700" letter-spacing="2">APPSITE  /  ENGINEERING ACTIVITY</text>
+<text x="35" y="66" font-size="31" fill="#f5f8ff" font-weight="700">GitHub activity dashboard</text>
+<text x="1128" y="48" font-size="13" fill="#a0c5d8" text-anchor="end" letter-spacing="1">DAILY SNAPSHOT</text>
+<rect x="35" y="108" width="272" height="120" rx="17" fill="#101e32" stroke="#314b68"/><text x="58" y="141" font-size="18" fill="#b0c3db" >Contributions · last year</text><text x="58" y="190" font-size="40" fill="#eaf4ff" font-weight="700">1,671</text><path d="M58 209h226" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+<rect x="321" y="108" width="272" height="120" rx="17" fill="#101e32" stroke="#314b68"/><text x="344" y="141" font-size="18" fill="#b0c3db" >Active days · last year</text><text x="344" y="190" font-size="40" fill="#eaf4ff" font-weight="700">239</text><path d="M344 209h226" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+<rect x="607" y="108" width="272" height="120" rx="17" fill="#101e32" stroke="#314b68"/><text x="630" y="141" font-size="18" fill="#b0c3db" >Public repositories</text><text x="630" y="190" font-size="40" fill="#eaf4ff" font-weight="700">5</text><path d="M630 209h226" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+<rect x="893" y="108" width="272" height="120" rx="17" fill="#101e32" stroke="#314b68"/><text x="916" y="141" font-size="18" fill="#b0c3db" >Public repository stars</text><text x="916" y="190" font-size="40" fill="#eaf4ff" font-weight="700">1</text><path d="M916 209h226" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+<rect x="35" y="246" width="450" height="277" rx="17" fill="#101e32" stroke="#314b68"/>
+<text x="58" y="284" font-size="24" fill="#eaf4ff" font-weight="700">Contribution streaks</text>
+<text x="58" y="330" font-size="17" fill="#b0c3db" >Current streak</text>
+<text x="58" y="377" font-size="37" fill="#7dd3fc" font-weight="700">21 days</text>
+<text x="58" y="428" font-size="17" fill="#b0c3db" >Longest streak · last year</text>
+<text x="58" y="474" font-size="37" fill="#5eead4" font-weight="700">21 days</text>
+<rect x="501" y="246" width="664" height="277" rx="17" fill="#101e32" stroke="#314b68"/>
+<text x="526" y="284" font-size="24" fill="#eaf4ff" font-weight="700">Public repository languages</text>
+<text x="526" y="317" font-size="16" fill="#b0c3db" >Dart</text>
+<text x="1138" y="317" font-size="16" fill="#dceafa" text-anchor="end">91.3%</text>
+<rect x="744" y="305" width="285" height="10" rx="5" fill="#24364c"/><rect x="744" y="305" width="260.22" height="10" rx="5" fill="#38bdf8"/>
+<text x="526" y="357" font-size="16" fill="#b0c3db" >Swift</text>
+<text x="1138" y="357" font-size="16" fill="#dceafa" text-anchor="end">3.7%</text>
+<rect x="744" y="345" width="285" height="10" rx="5" fill="#24364c"/><rect x="744" y="345" width="10.46" height="10" rx="5" fill="#fb7185"/>
+<text x="526" y="397" font-size="16" fill="#b0c3db" >Python</text>
+<text x="1138" y="397" font-size="16" fill="#dceafa" text-anchor="end">2.4%</text>
+<rect x="744" y="385" width="285" height="10" rx="5" fill="#24364c"/><rect x="744" y="385" width="6.73" height="10" rx="5" fill="#5eead4"/>
+<text x="526" y="437" font-size="16" fill="#b0c3db" >Kotlin</text>
+<text x="1138" y="437" font-size="16" fill="#dceafa" text-anchor="end">1.5%</text>
+<rect x="744" y="425" width="285" height="10" rx="5" fill="#24364c"/><rect x="744" y="425" width="4.34" height="10" rx="5" fill="#a78bfa"/>
+<text x="526" y="477" font-size="16" fill="#b0c3db" >Ruby</text>
+<text x="1138" y="477" font-size="16" fill="#dceafa" text-anchor="end">0.8%</text>
+<rect x="744" y="465" width="285" height="10" rx="5" fill="#24364c"/><rect x="744" y="465" width="2.26" height="10" rx="5" fill="#94a3b8"/>
+<text x="35" y="557" font-size="15" fill="#91aac3" >Contribution counts reflect data visible to the workflow; language shares are public code bytes, not skill levels.</text>
+<text x="35" y="582" font-size="14" fill="#91aac3" >Updated 2026-12-26 11:14 UTC  /  Source: GitHub API</text>
+</svg>
